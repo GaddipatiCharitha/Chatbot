@@ -1,0 +1,60 @@
+version: "3.1"
+
+nlu:
+
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - नमस्ते
+    - हेलो
+
+- intent: select_college
+  examples: |
+    - I want information about [Alliance University](college_name)
+    - Tell me about [PES University](college_name)
+    - Information about [Jain University](college_name)
+    - मुझे [Christ University](college_name) के बारे में बताएं
+    - [RV College of Engineering](college_name) जानकारी
+
+- intent: ask_courses
+  examples: |
+    - What courses are offered?
+    - Courses available?
+    - कौन से कोर्स उपलब्ध हैं?
+    - available programs
+
+- intent: ask_fees
+  examples: |
+    - What is the fee structure?
+    - Fees details
+    - फीस कितनी है?
+    - tuition fees
+
+- intent: ask_placement
+  examples: |
+    - Placement details
+    - What is the average package?
+    - प्लेसमेंट जानकारी
+    - highest package
+
+- intent: ask_admission
+  examples: |
+    - Admission process?
+    - How to apply?
+    - एडमिशन प्रक्रिया क्या है?
+    - eligibility criteria
+
+- intent: ask_contact
+  examples: |
+    - Location?
+    - Contact details?
+    - कॉलेज कहाँ है?
+    - phone number
+
+- intent: ask_course_details
+  examples: |
+    - Tell me about [B.Tech CSE](course_name)
+    - Details of [MBA](course_name)
+    - [BBA](course_name) जानकारी

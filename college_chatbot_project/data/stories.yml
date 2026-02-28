@@ -1,0 +1,38 @@
+version: "3.1"
+
+stories:
+
+- story: select college flow
+  steps:
+    - intent: select_college
+    - action: action_set_college
+
+- story: ask courses
+  steps:
+    - intent: ask_courses
+    - action: action_get_courses
+
+- story: ask fees
+  steps:
+    - intent: ask_fees
+    - action: action_get_fees
+
+- story: ask placement
+  steps:
+    - intent: ask_placement
+    - action: action_get_placement
+
+- story: ask admission
+  steps:
+    - intent: ask_admission
+    - action: action_get_admission
+
+- story: ask contact
+  steps:
+    - intent: ask_contact
+    - action: action_get_location_contact
+
+- story: ask course details
+  steps:
+    - intent: ask_course_details
+    - action: action_get_course_details

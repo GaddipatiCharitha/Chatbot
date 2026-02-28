@@ -1,0 +1,39 @@
+{
+  "colleges": {
+    "Alliance University": {
+      "courses": ["B.Tech CSE", "MBA", "BBA"],
+      "fees": "₹3-6 Lakhs",
+      "placement": "Average ₹6 LPA, Highest ₹25 LPA",
+      "admission": "Based on JEE/COMEDK",
+      "contact": "Bangalore | +91 9876543210"
+    },
+    "PES University": {
+      "courses": ["B.Tech AI & ML", "MBA"],
+      "fees": "₹4-8 Lakhs",
+      "placement": "Average ₹7 LPA",
+      "admission": "PESSAT Entrance",
+      "contact": "Bangalore | +91 9123456780"
+    },
+    "Jain University": {
+      "courses": ["BCA", "MBA"],
+      "fees": "₹2-5 Lakhs",
+      "placement": "Average ₹5 LPA",
+      "admission": "Merit Based",
+      "contact": "Bangalore | +91 9988776655"
+    },
+    "RV College of Engineering": {
+      "courses": ["B.Tech CSE", "ECE"],
+      "fees": "₹3 Lakhs",
+      "placement": "Average ₹8 LPA",
+      "admission": "KCET/COMEDK",
+      "contact": "Bangalore | +91 8877665544"
+    },
+    "Christ University": {
+      "courses": ["BBA", "MBA"],
+      "fees": "₹4 Lakhs",
+      "placement": "Average ₹6 LPA",
+      "admission": "Entrance + Interview",
+      "contact": "Bangalore | +91 7766554433"
+    }
+  }
+}

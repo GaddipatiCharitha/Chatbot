@@ -1,0 +1,45 @@
+version: "3.1"
+
+intents:
+  - greet
+  - select_college
+  - ask_courses
+  - ask_fees
+  - ask_placement
+  - ask_admission
+  - ask_contact
+  - ask_course_details
+
+entities:
+  - college_name
+  - course_name
+
+slots:
+  college_name:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: college_name
+
+  course_name:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: course_name
+
+responses:
+  utter_greet:
+    - text: "Hello! Please select a college. नमस्ते! कृपया कॉलेज चुनें।"
+
+actions:
+  - action_list_colleges
+  - action_set_college
+  - action_get_courses
+  - action_get_fees
+  - action_get_placement
+  - action_get_admission
+  - action_get_location_contact
+  - action_get_course_details
+  - action_default_fallback
